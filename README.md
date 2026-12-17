@@ -1,6 +1,9 @@
 # DevConnect: Spring Boot Lab 01
 
 **Name:** Kavya Tejani
+
+**Roll No:** 25bcs10690
+
 **Group:** A
 
 Developer and Project REST APIs with request/response DTOs, built on Spring Boot, Spring Data JPA and PostgreSQL.
@@ -15,6 +18,8 @@ Developer and Project REST APIs with request/response DTOs, built on Spring Boot
 2. Set the password as an environment variable:
    ```bash
    export DB_PASSWORD='your_password'        # PowerShell: $env:DB_PASSWORD='your_password'
+   export DB_URL='jdbc:postgresql://localhost:5432/devconnecta'   # optional
+   export DB_USERNAME='devconnect_a'                              # optional
    ```
    In IntelliJ, add `DB_PASSWORD` under Run > Edit Configurations > Environment variables.
 3. Start the app: `./mvnw spring-boot:run` (Windows: `mvnw.cmd spring-boot:run`). It runs on port 8080.
